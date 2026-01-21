@@ -1,0 +1,111 @@
+/* MyOrders.css */
+
+.orders-container {
+    background-color: var(--color-primary-bg);
+    color: var(--color-text-light);
+    min-height: 100vh;
+    padding: 30px 5%;
+}
+
+.orders-title {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.693);
+    border-bottom: 8px solid yellow;
+    border-bottom-style: dashed;
+    border-bottom-width: thick;
+    font-family: "Oswald", sans-serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin-bottom: 50px;
+    padding-bottom: 10px;
+    text-shadow: 0 0 10px rgba(130, 164, 193, 0.2);
+    font-weight: 400;
+}
+
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.order-card {
+    background-color: var(--color-card-bg);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7), var(--shadow-card-inner);
+    border: 1px solid var(--color-border-dark);
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.order-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--color-accent-yellow);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.9), var(--shadow-hover-yellow);
+}
+
+.order-name {
+    font-size: 1.8rem;
+    color: var(--color-accent-slate);
+    font-family: "Bebas Neue", sans-serif;
+    margin-bottom: 5px;
+}
+
+.order-price {
+    font-family: "Oswald", sans-serif;
+    font-size: 1.3rem;
+    color: var(--color-accent-yellow);
+    text-shadow: 0 0 8px rgba(249, 219, 51, 0.3);
+}
+
+.order-id, .order-date {
+    font-size: 0.85rem;
+    color: var(--color-subtle-text);
+    font-family: "Inter", sans-serif;
+    margin-bottom: 8px;
+}
+
+.order-status {
+    font-family: "Lexend", sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    padding: 4px 12px;
+    border-radius: 4px;
+    background: rgba(130, 164, 193, 0.1);
+    color: var(--color-accent-slate);
+    border: 1px solid var(--color-accent-slate);
+}
+
+/* Give Feedback Button */
+.feedback-btn {
+    background-color: var(--color-accent-yellow);
+    color: #121212;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Lexend", sans-serif;
+    font-weight: 700;
+    transition: all 0.2s ease;
+}
+
+.feedback-btn:hover {
+    background-color: transparent;
+    color: rgb(62, 244, 62);
+    border-top: 3px solid var(--color-accent-yellow);
+    border-bottom: 3px solid var(--color-accent-yellow);
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .order-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+}

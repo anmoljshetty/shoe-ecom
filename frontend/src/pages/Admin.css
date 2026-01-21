@@ -1,0 +1,157 @@
+/* Admin.css */
+
+.admin-container {
+    background-color: var(--color-primary-bg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 5%;
+}
+
+.admin-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.admin-title {
+    font-family: "Oswald", sans-serif;
+    color: rgba(255, 255, 255, 0.7);
+    border-bottom: 8px dashed var(--color-accent-yellow);
+    font-size: clamp(2rem, 5vw, 3rem);
+    padding-bottom: 10px;
+    font-weight: 400;
+}
+
+.admin-subtitle {
+    color: var(--color-accent-slate);
+    font-family: "Lexend", sans-serif;
+    margin-top: 10px;
+    letter-spacing: 1px;
+}
+
+.admin-form {
+    background-color: var(--color-card-bg);
+    padding: 40px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 650px;
+    border: 1px solid var(--color-border-dark);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.8), var(--shadow-card-inner);
+}
+
+.form-group {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+.admin-form label {
+    color: var(--color-accent-slate);
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+.admin-form input {
+    background: var(--color-primary-bg);
+    border: 1px solid var(--color-border-dark);
+    color: var(--color-text-light);
+    padding: 14px;
+    border-radius: 5px;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.admin-form input:focus {
+    border-color: var(--color-accent-yellow);
+    box-shadow: 0 0 8px rgba(249, 219, 51, 0.2);
+}
+
+.admin-submit-btn {
+    width: 100%;
+    padding: 18px;
+    background-color: var(--color-accent-yellow);
+    color: #121212;
+    border: none;
+    border-radius: 5px;
+    font-family: "Lexend", sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: all 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.admin-submit-btn:hover:not(:disabled) {
+    background-color: transparent;
+    color: rgb(62, 244, 62);
+    border-top: 4px solid var(--color-accent-yellow);
+    border-bottom: 4px solid var(--color-accent-yellow);
+    transform: scale(1.03);
+}
+
+.admin-submit-btn:disabled {
+    background-color: #333;
+    color: #888;
+    cursor: not-allowed;
+}
+
+/* Magic Toggle Style */
+.magic-toggle-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: transparent;
+    color: var(--color-accent-slate);
+    border: 1px solid var(--color-accent-slate);
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+
+.magic-toggle-btn:hover {
+    border-color: var(--color-accent-yellow);
+    color: var(--color-accent-yellow);
+}
+
+/* Success View Styling */
+.thank-you-container {
+    text-align: center;
+    margin-top: 100px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.success-icon {
+    font-size: 5rem;
+    color: #3ef43e;
+    margin-top: 20px;
+    text-shadow: 0 0 20px rgba(62, 244, 62, 0.4);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive adjustment */
+@media (max-width: 600px) {
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}

@@ -1,0 +1,175 @@
+/* ============================= */
+/* Modal Overlay */
+/* ============================= */
+
+.feedback-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.92);
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* ============================= */
+/* Modal Card */
+/* ============================= */
+
+.feedback-content {
+    background-color: var(--color-card-bg);
+    border: 1px solid var(--color-border-dark);
+    border-radius: 12px;
+    padding: 40px;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), var(--shadow-card-inner);
+}
+
+.feedback-content h2 {
+    font-family: "Oswald", sans-serif;
+    color: var(--color-text-light);
+    border-bottom: 4px dashed yellow;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* ============================= */
+/* Star Rating */
+/* ============================= */
+
+.star-rating {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.star-rating button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 4.5rem;
+    padding: 0;
+    line-height: 1;
+    transition: transform 0.2s ease;
+}
+
+.star-rating button:hover {
+    transform: scale(1.15);
+}
+
+.star-rating .on {
+    color: var(--color-accent-yellow);
+    text-shadow: 0 0 15px rgba(249, 219, 51, 0.6);
+}
+
+.star-rating .off {
+    color: #333;
+}
+
+/* ============================= */
+/* Input Fields */
+/* ============================= */
+
+.feedback-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.feedback-input-field {
+    width: 100%;
+    background: var(--color-primary-bg);
+    border: 1px solid var(--color-border-dark);
+    color: var(--color-text-light);
+    padding: 12px 15px;
+    border-radius: 5px;
+    font-family: "Inter", sans-serif;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.feedback-input-field:focus {
+    border-color: var(--color-accent-yellow);
+}
+
+/* ============================= */
+/* Textarea */
+/* ============================= */
+
+.feedback-content textarea {
+    width: 100%;
+    background: var(--color-primary-bg);
+    border: 1px solid var(--color-border-dark);
+    color: var(--color-text-light);
+    padding: 12px 15px;
+    border-radius: 5px;
+    font-family: "Inter", sans-serif;
+    outline: none;
+    resize: none;
+    height: 120px;
+    margin-bottom: 25px;
+}
+
+.feedback-content textarea:focus {
+    border-color: var(--color-accent-yellow);
+}
+
+/* ============================= */
+/* Buttons */
+/* ============================= */
+
+.modal-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.submit-feedback-btn,
+.cancel-feedback-btn {
+    flex: 1;
+    background-color: var(--color-accent-yellow);
+    color: #121212;
+    border: 3px solid transparent;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Lexend", sans-serif;
+    font-weight: 700;
+    transition: all 0.2s ease;
+    text-transform: uppercase;
+}
+
+.submit-feedback-btn:hover{
+    background-color: transparent !important;
+    color: rgb(62, 244, 62) !important;
+    border-top: 3px solid var(--color-accent-yellow) !important;
+    border-bottom: 3px solid var(--color-accent-yellow) !important;
+    transform: scale(1.05);
+}
+
+.cancel-feedback-btn:hover {
+    background-color: transparent !important;
+    color: rgb(211, 44, 44) !important;
+    border-top: 3px solid var(--color-accent-yellow) !important;
+    border-bottom: 3px solid var(--color-accent-yellow) !important;
+    transform: scale(1.05);
+}
+
+/* Disabled submit */
+.submit-feedback-btn:disabled {
+    background-color: #333;
+    color: #666;
+    cursor: not-allowed;
+    border: 3px solid #333;
+    transform: none;
+}

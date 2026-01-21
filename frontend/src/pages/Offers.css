@@ -1,0 +1,74 @@
+.offers-container {
+    background-color: var(--color-primary-bg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 5%;
+}
+
+.offers-title {
+    font-family: "Oswald", sans-serif;
+    color: rgba(255, 255, 255, 0.7);
+    border-bottom: 6px dashed var(--color-accent-yellow);
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    margin-bottom: 50px;
+    padding-bottom: 10px;
+}
+
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    width: 100%;
+}
+
+.offer-item {
+    background: var(--color-card-bg);
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid var(--color-border-dark);
+    position: relative;
+    transition: 0.3s;
+}
+
+.offer-item:hover {
+    border-color: var(--color-accent-yellow);
+    transform: translateY(-5px);
+}
+
+.offer-index {
+    color: var(--color-accent-yellow);
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.offer-item h3 {
+    color: var(--color-accent-slate);
+    font-family: "Oswald", sans-serif;
+    margin-bottom: 15px;
+}
+
+.offer-item p {
+    color: var(--color-subtle-text);
+    line-height: 1.6;
+}
+
+.back-btn {
+    margin-top: 50px;
+    background: transparent;
+    color: var(--color-accent-yellow);
+    border: 1px solid var(--color-accent-yellow);
+    padding: 12px 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: var(--color-accent-yellow);
+    color: #000;
+}
